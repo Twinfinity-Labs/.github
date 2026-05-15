@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/agentivium-logo.png" alt="Agentivium AI" width="520" />
+  <img src="./assets/agentivium-logo-bg.png" alt="Agentivium AI" width="620" />
 
   <p><strong>Building the scientific and engineering foundations of the agent-native 5.0 era.</strong></p>
 </div>
