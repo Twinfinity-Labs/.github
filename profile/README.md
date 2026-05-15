@@ -1,109 +1,65 @@
-# Welcome to Twinfinity Labs 🚀
-
-![Twinfinity Labs Banner](https://via.placeholder.com/1200x300/0D1117/58A6FF?text=Twinfinity+Labs)
-
-## About Us
-
-Twinfinity Labs is an innovative technology organization focused on building cutting-edge solutions and fostering open-source collaboration. We specialize in developing robust, scalable applications and tools that push the boundaries of what's possible.
-
-## 🎯 Our Mission
-
-To create innovative software solutions that empower developers and organizations to build better, faster, and more efficiently.
-
-## 💻 Technologies We Work With
-
 <div align="center">
+  <img src="./assets/agentivium-logo.png" alt="Agentivium AI" width="520" />
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-
+  <p><strong>Building the scientific and engineering foundations of the agent-native 5.0 era.</strong></p>
 </div>
 
-## 🌟 What We Do
+Agentivium AI is a research initiative exploring the future of agent-native intelligent infrastructure, where autonomous AI agents become native actors embedded across computing systems, workflows, organizations, and society.
 
-### Core Focus Areas
-
-- **🔧 Full-Stack Development**: Building modern web applications with cutting-edge technologies
-- **☁️ Cloud Infrastructure**: Designing and implementing scalable cloud-native solutions
-- **🤖 Automation**: Creating tools and workflows to improve developer productivity
-- **📊 Data Engineering**: Processing and analyzing data at scale
-- **🔐 Security**: Implementing best practices in application and infrastructure security
-
-## 🚀 Our Projects
-
-Our organization maintains a diverse portfolio of projects ranging from internal tools to open-source contributions. We believe in:
-
-- **Quality over Quantity**: Every project is built with attention to detail and best practices
-- **Innovation**: Exploring new technologies and approaches to solve complex problems
-- **Collaboration**: Working together to create better solutions
-- **Open Source**: Contributing back to the community whenever possible
-
-## 🤝 Contributing
-
-We welcome contributions from the community! Here's how you can get involved:
-
-1. **Check out our repositories**: Browse through our public projects
-2. **Report issues**: Found a bug? Let us know!
-3. **Submit pull requests**: Have an improvement? We'd love to review it
-4. **Share ideas**: Got suggestions? Open a discussion
-
-For detailed contribution guidelines, please check individual repository CONTRIBUTING.md files.
-
-## 📫 Get in Touch
-
-- **GitHub**: [@Twinfinity-Labs](https://github.com/Twinfinity-Labs)
-- **Issues**: Feel free to open issues in our repositories
-- **Discussions**: Join the conversation in our project discussions
-
-## 📊 Organization Stats
+Our work starts from a simple premise: the next phase of AI will not be defined only by larger models, but by systems that allow autonomous agents to execute, coordinate, and operate safely across real-world environments.
 
 <div align="center">
-
-![GitHub Organization Stars](https://img.shields.io/github/stars/Twinfinity-Labs?style=social)
-![GitHub Organization Followers](https://img.shields.io/github/followers/Twinfinity-Labs?style=social)
-
+  <img src="./assets/agentivium-mark.png" alt="" width="88" />
 </div>
 
-## 🏆 Our Values
+## Research Focus
 
-- **🎯 Excellence**: Striving for the highest quality in everything we do
-- **🤝 Collaboration**: Working together to achieve more
-- **💡 Innovation**: Always exploring new ideas and technologies
-- **🌱 Growth**: Continuous learning and improvement
-- **🔓 Transparency**: Open and honest communication
+| Area | What We Study |
+| --- | --- |
+| **Agent-Native Infrastructure** | Infrastructure, runtime environments, memory, tool integration, observability, policy enforcement, rollback, recovery, HPC integration, IoT integration, and execution foundations for autonomous AI agents. |
+| **Multi-Agent Orchestration** | Task decomposition, agent communication, coordination, resource-aware scheduling, workflow orchestration, utility/cost/risk-aware collaboration, and evaluation metrics for collective agent intelligence. |
+| **Trustworthy Agentic Systems** | Safety, controllability, auditability, permission boundaries, execution tracing, panic engineering, human oversight, operational governance, and failure analysis for tool-using agents. |
 
-## 📚 Resources
+## Flagship Testbeds
 
-- [Organization Website](#) *(Coming Soon)*
-- [Documentation](#) *(Coming Soon)*
-- [Blog](#) *(Coming Soon)*
-- [Community Guidelines](#) *(Coming Soon)*
+| Testbed | Direction |
+| --- | --- |
+| **Agent-Native HPC** | Autonomous AI agents for scientific workflows, HPC resource orchestration, experiment automation, monitoring, and intelligent computing environments. |
+| **Cognitive AI for Real-World Systems** | Agent-native cognitive systems that transform fragmented real-world data into reasoning, narratives, decisions, and trustworthy human-facing value. |
+| **Panic Engineering** | Failure dynamics, control mechanisms, observability, rollback, audit trails, and reliability foundations for autonomous AI systems with real-world execution capabilities. |
 
-## 🔒 Security
+## Research Outputs
 
-Security is a top priority at Twinfinity Labs. If you discover a security vulnerability, please report it responsibly:
+Agentivium AI works toward:
 
-- **Do not** open public issues for security vulnerabilities
-- Contact us privately through GitHub Security Advisories
-- We'll work with you to address the issue promptly
+- scientific publications and technical reports;
+- open-source research infrastructure;
+- agent-native experimental systems;
+- evaluation frameworks and benchmarks;
+- real-world deployment testbeds;
+- research notes and engineering reflections through Agentivium Log.
 
-## 📄 License
+## Join Agentivium AI
 
-Unless otherwise specified, our projects are licensed under various open-source licenses. Check individual repositories for specific licensing information.
+We welcome students and collaborators interested in AI systems, autonomous agents, multi-agent systems, HPC and scientific computing, distributed systems, evaluation and benchmarking, AI safety and reliability, IoT, real-world AI systems, and technical research writing.
+
+Contribution tracks include:
+
+| Track | Focus |
+| --- | --- |
+| **AI Systems** | Agent runtimes, execution infrastructure, observability, and system interfaces. |
+| **Multi-Agent Systems** | Task decomposition, coordination, communication, collaboration, and utility metrics. |
+| **Trustworthy Agentic Systems** | Safety, auditability, panic engineering, rollback, permission boundaries, and governance. |
+| **Agent-Native HPC** | Scientific workflows, scheduler interaction, experiment automation, and computing agents. |
+| **Cognitive AI Testbeds** | IoT data, digital thread, real-world validation, agriculture 5.0 systems, and human-facing reasoning. |
+| **Research Writing** | Paper reviews, technical reports, research notes, documentation, and survey writing. |
+
+## Learn More
+
+- Website: coming soon
+- Blog: Agentivium Log, coming soon
+- GitHub: [AgentiviumAI](https://github.com/AgentiviumAI)
 
 ---
 
-<div align="center">
-
-**Built with ❤️ by the Twinfinity Labs Team**
-
-⭐ **Star our repositories** | 🐛 **Report bugs** | 💡 **Suggest features**
-
-</div>
+Agentivium AI is building trustworthy agent-native systems for the next generation of intelligent infrastructure.
