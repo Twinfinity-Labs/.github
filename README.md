@@ -2,7 +2,7 @@
 
 This repository contains organization-level configuration and public profile content for **Agentivium AI**.
 
-Agentivium AI is a research initiative building the scientific and engineering foundations of the agent-native 5.0 era: intelligent infrastructure where autonomous AI agents can act, coordinate, and collaborate safely across computational and real-world systems.
+Agentivium AI advances the agent-native frontier through research on autonomous agents, multi-agent orchestration, and trustworthy agentic systems.
 
 ## Repository Structure
 
@@ -14,7 +14,7 @@ Agentivium AI is a research initiative building the scientific and engineering f
 
 The profile presents Agentivium AI's research identity, including:
 
-- agent-native infrastructure;
+- agent-native systems;
 - multi-agent orchestration;
 - trustworthy agentic systems;
 - Agent-Native HPC;
@@ -34,10 +34,10 @@ This `.github` repository is the central home for organization-wide GitHub mater
 
 ## Research Direction
 
-Agentivium AI studies autonomous agents as operational actors in complex environments, with emphasis on infrastructure, orchestration, observability, auditability, rollback, evaluation, and real-world validation.
+Agentivium AI studies the foundations of agent-native systems: execution, orchestration, trust, and real-world validation.
 
 The organization is not positioned as a generic AI application group or product startup. Its GitHub presence should support a research-grade, systems-oriented identity focused on open scientific collaboration and trustworthy engineering.
 
 ---
 
-**Agentivium AI** - Building trustworthy agent-native systems for the next generation of intelligent infrastructure.
+**Agentivium AI** - Advancing the agent-native frontier.
